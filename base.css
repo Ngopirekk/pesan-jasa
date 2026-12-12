@@ -1,0 +1,20 @@
+        * {
+            margin: 0;
+            padding: 0
+        }
+
+        body {
+            background: #f4f6fc
+        }
+
+        [hidden] {
+            display: none !important
+        }
+
+        html,
+        body {
+            touch-action: pan-x pan-y;
+            -webkit-text-size-adjust: 100%;
+            text-size-adjust: 100%
+        }
+    
